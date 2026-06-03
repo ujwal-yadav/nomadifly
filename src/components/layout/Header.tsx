@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { NAV_LINKS } from "@/lib/constants";
 import { PhoneIcon, MenuIcon, CloseIcon } from "@/components/icons";
 
@@ -12,14 +13,14 @@ export default function Header() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-18 items-center justify-between">
           {/* Logo */}
-          <a href="/" className="flex items-center gap-2.5 text-white">
+          <Link href="/" className="flex items-center gap-2.5 text-white">
             <svg className="w-8 h-8" viewBox="0 0 42 41" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path fill="#C4973B" d="M20.6035 40.0799C31.6493 40.0799 40.6035 31.1256 40.6035 20.0799C40.6035 9.03425 31.6493 0.0799561 20.6035 0.0799561C9.55781 0.0799561 0.603516 9.03425 0.603516 20.0799C0.603516 31.1256 9.55781 40.0799 20.6035 40.0799ZM23.6905 15.5325C25.3953 13.8276 25.3953 11.0635 23.6905 9.35861C21.9856 7.65373 19.2215 7.65373 17.5166 9.35861C15.8118 11.0635 15.8118 13.8276 17.5166 15.5325L20.6035 18.6194L23.6905 15.5325ZM25.151 23.1669C26.8559 24.8718 29.62 24.8718 31.3249 23.1669C33.0297 21.462 33.0297 18.6979 31.3249 16.993C29.62 15.2882 26.8559 15.2882 25.151 16.993L22.0641 20.08L25.151 23.1669ZM23.6905 30.8013C25.3953 29.0964 25.3953 26.3323 23.6905 24.6274L20.6035 21.5405L17.5166 24.6274C15.8118 26.3323 15.8118 29.0964 17.5166 30.8013C19.2215 32.5062 21.9856 32.5062 23.6905 30.8013ZM9.88214 23.1669C8.17731 21.462 8.17731 18.6979 9.88214 16.993C11.5871 15.2882 14.3512 15.2882 16.0561 16.993L19.143 20.08L16.0561 23.1669C14.3512 24.8718 11.5871 24.8718 9.88214 23.1669Z" clipRule="evenodd" fillRule="evenodd" />
             </svg>
             <span className="text-[18px] font-bold tracking-wider">
               NOMADI<span className="text-gold">FLY</span>
             </span>
-          </a>
+          </Link>
 
           {/* Desktop nav */}
           <nav className="hidden lg:flex items-center gap-8">
@@ -52,12 +53,12 @@ export default function Header() {
             >
               <PhoneIcon className="w-4 h-4" />
             </a>
-            <a
+            <Link
               href="/custom-trips"
               className="bg-gold hover:bg-gold-dark text-white text-[13px] font-semibold px-6 py-2.5 rounded-full transition-all shadow-[0_0_20px_rgba(196,151,59,0.3)] hover:shadow-[0_0_25px_rgba(196,151,59,0.5)] hover:-translate-y-px"
             >
               Plan a Trip
-            </a>
+            </Link>
           </div>
 
           {/* Mobile menu button */}
@@ -91,12 +92,12 @@ export default function Header() {
               >
                 <PhoneIcon className="w-4 h-4" />
               </a>
-              <a
+              <Link
                 href="/custom-trips"
                 className="bg-gold text-white text-sm font-semibold px-5 py-2 rounded-full"
               >
                 Plan a Trip
-              </a>
+              </Link>
             </div>
           </nav>
         </div>
